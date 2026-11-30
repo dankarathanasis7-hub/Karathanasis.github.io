@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charisios Karathanasis - Telecom & OSP Designer</title>
+    <style>
+        :root {
+            --primary: #1a365d;
+            --secondary: #2b6cb0;
+            --text: #2d3748;
+            --light-bg: #f7fafc;
+            --border: #e2e8f0;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background-color: var(--light-bg);
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #fff;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        header {
+            background: var(--primary);
+            color: #fff;
+            padding: 2.5rem 2rem;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: 0.5px;
+        }
+        .contact-info {
+            font-size: 0.95rem;
+            opacity: 0.9;
+        }
+        .contact-info span {
+            margin: 0 10px;
+            display: inline-block;
+        }
+        .contact-info a {
+            color: #fff;
+            text-decoration: none;
+        }
+        main {
+            padding: 2rem;
+        }
+        section {
+            margin-bottom: 2rem;
+        }
+        h2 {
+            color: var(--primary);
+            font-size: 1.4rem;
+            border-bottom: 2px solid var(--border);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .job {
+            margin-bottom: 1.5rem;
+        }
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            margin-bottom: 0.3rem;
+        }
+        .job-title {
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--secondary);
+        }
+        .company {
+            font-weight: 600;
+        }
+        .date {
+            font-size: 0.9rem;
+            color: #718096;
+            font-style: italic;
+        }
+        .job ul {
+            list-style-type: disc;
+            margin-left: 1.5rem;
+            font-size: 0.95rem;
+        }
+        .job li {
+            margin-bottom: 0.3rem;
+        }
+        .skills-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+        .skill-tag {
+            background: #ebf8ff;
+            color: var(--secondary);
+            padding: 0.3rem 0.8rem;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            border: 1px solid #bee3f8;
+        }
+        .education-item {
+            margin-bottom: 1rem;
+        }
+        .education-item h3 {
+            font-size: 1rem;
+            color: var(--secondary);
+        }
+        .education-item p {
+            font-size: 0.95rem;
+        }
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            font-size: 0.85rem;
+            color: #a0aec0;
+            border-top: 1px solid var(--border);
+            background: var(--light-bg);
+        }
+        @media (max-width: 600px) {
+            .job-header {
+                flex-direction: column;
+            }
+            header {
+                padding: 1.5rem 1rem;
+            }
+            main {
+                padding: 1.5rem 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Charisios Karathanasis</h1>
+        <div class="contact-info">
+            <span>📍 Toronto, ON</span>
+            <span>📧 <a href="mailto:dan7.karathanasis7@hotmail.com">dan7.karathanasis7@hotmail.com</a></span>
+            <span>📞 +1 416 272 4535</span>
+        </div>
+    </header>
+
+    <main>
+        <section id="experience">
+            <h2>Work Experience</h2>
+
+            <div class="job">
+                <div class="job-header">
+                    <div>
+                        <span class="job-title">GHz Rogers Uplift London SR Designer</span> - 
+                        <span class="company">Cable Control Systems</span>
+                    </div>
+                    <span class="date">2016 – 2019</span>
+                </div>
+                <ul>
+                    <li>Experience in FTTH Planning and Design in Spatial Net with producing construction drawings in GPON, FTTH, FTTX and HFC networks.</li>
+                    <li>Experience with Segmentation 3 using Aurora Nodes NC4000S2 and Segmentation-4.</li>
+                    <li><strong>1.2 GHz Rogers Uplift London SR Designer at Ledcor:</strong> Designed 10 parent nodes.</li>
+                    <li>Performed detailed layout and design of PON (GPON / FTTH) networks and HFC broadband plant extensions utilizing various programs while incorporating safety into all aspects of design.</li>
+                    <li>Supported projects such as node splits, hub collapses and transport project designs.</li>
+                    <li>Performed quality control and field checks of construction and inspections.</li>
+                    <li>Read and interpreted outside plant records (data, maps, fiber network designs).</li>
+                    <li>Maintained knowledge of current OSP design principles and industry standards, performing in compliance with updated Safety Codes, Electric Codes, customer practices and procedures.</li>
+                    <li>Conducted site walks for data collection of all surface features and underground utility data necessary to support the preparation of construction drawings complete and suitable for construction.</li>
+                    <li>Performed system design, created BOM and provided construction quotes for requested projects.</li>
+                    <li>Collaborated with team members from other divisions to overcome project challenges and issues.</li>
+                    <li>Followed company standards and procedures related to Health & Safety while performing assigned job duties.</li>
+                    <li>Automatic signal-leveling to correctly calculate and propagate signal levels across the network; color-coded visual warnings for tracking selected signal-level tolerances on all equipment and cables.</li>
+                    <li>Centralized and distributed power support and forward- and return-path management for all HFC architecture.</li>
+                    <li>Tracking of individual fiber-to-buss port assignments at the node; customizable options for modeling RF tap power calculations as a linear or polynomial shape.</li>
+                    <li>Automatic configuration and placement of taps and passive devices, with configurable warnings when return signals are out of design specifications.</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <div class="job-header">
+                    <div>
+                        <span class="job-title">Street Light Design</span> - 
+                        <span class="company">DPM Energy</span>
+                    </div>
+                </div>
+                <ul>
+                    <li>Cleaned land base, created Civil layer and land base layer.</li>
+                    <li>Placed transformers and street light poles, ran photometric analysis, finalized AutoCAD drawings based on city specifications.</li>
+                    <li>Designed UG and Overhead Hydro profiles.</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <div class="job-header">
+                    <div>
+                        <span class="job-title">FTTH and FTTC Designer (OCT-NCC)</span> - 
+                        <span class="company">Rogers Cable, Brampton, ON</span>
+                    </div>
+                    <span class="date">2010 – 2016</span>
+                </div>
+                <ul>
+                    <li>Utilized software such as Spatial Net, MapInfo, MicroStation, Rog Fiber, R.P.A.T.S, and VISIO for completing customer projects and activities.</li>
+                    <li>Provided quality control on contractors' input in Spatial Net.</li>
+                    <li>Attached permits, support documents, and design calculations to projects.</li>
+                    <li>Provided ongoing training and support for RWI, RBS, GT, and New Rings.</li>
+                    <li>Reviewed and evaluated current processes with recommendations.</li>
+                    <li>Long Haul Fiber on CP and CN Rail radio sites and tie-in to Rogers Network.</li>
+                    <li>Completed Fiber as-built turnkey with embedded circuits.</li>
+                    <li>RBS projects and conversion to digital fiber project (e.g., 7550 Ogden Dale Road S.E. for Rogers Cable).</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <div class="job-header">
+                    <div>
+                        <span class="job-title">Fiber Optic Technician</span> - 
+                        <span class="company">Rogers Cable, Brampton, ON</span>
+                    </div>
+                    <span class="date">2007 – 2016</span>
+                </div>
+                <ul>
+                    <li>Conversion of all Bell GT Network and fibers, embedded circuits, etc., in Montreal 400 Bridge Rue Head End Update that Rogers acquired from Bell.</li>
+                    <li>RF system design for CATV networks (SFU, MDU, Nodes, Profiles & Powering).</li>
+                    <li>Utilized Spatial-Net to design new plant extensions, produce various maps for construction purposes, and design forward and reverse paths & powering.</li>
+                    <li>Updated RF and Fiber Design databases.</li>
+                    <li>Maintained system maps, cable fiber routes, node profiles, and powering data.</li>
+                    <li>Designed fibre optic networks (Cable TV) to meet client design specifications.</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <div class="job-header">
+                    <div>
+                        <span class="job-title">Surveyor</span> - 
+                        <span class="company">Plantec, Markham, ON</span>
+                    </div>
+                    <span class="date">2006 – 2007</span>
+                </div>
+                <ul>
+                    <li>Captured IB elevations, M.H. elevations, curbs, sidewalks, and storm sewers.</li>
+                    <li>Produced CAD drawings for the Permits Department.</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <div class="job-header">
+                    <div>
+                        <span class="job-title">Utility Locator</span> - 
+                        <span class="company">Canadian Locators Inc., Markham, ON</span>
+                    </div>
+                    <span class="date">2005 – 2006</span>
+                </div>
+                <ul>
+                    <li>Performed utility locates (CATV) for Enbridge Gas, Bell, and Hydro One.</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <div class="job-header">
+                    <div>
+                        <span class="job-title">Coaxial Designer</span> - 
+                        <span class="company">Rogers Cable, Brampton, ON</span>
+                    </div>
+                    <span class="date">1998 – 2000</span>
+                </div>
+                <ul>
+                    <li>Designed operation of forward and reverse coaxial plant from routing to equipment.</li>
+                    <li>Routing, fiber assignment, splicing, enclosures, terminating enclosures, drop circuits.</li>
+                    <li>Powering of plant and subscriber signal levels.</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <div class="job-header">
+                    <div>
+                        <span class="job-title">Contractor</span> - 
+                        <span class="company">High Tech Communications, Ingram, ON</span>
+                    </div>
+                    <span class="date">1992 – 1993</span>
+                </div>
+                <ul>
+                    <li>St. Catherine's hydro conversion phase with respect to service cables, manholes, trenches, and pole locations.</li>
+                    <li>Utilized Cable CADD for conversion phases 3, 4, and 5.</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <div class="job-header">
+                    <div>
+                        <span class="job-title">CATV Designer</span> - 
+                        <span class="company">N.E.L/Superior Cable Systems, Scarborough, ON</span>
+                    </div>
+                    <span class="date">1989 – 1992</span>
+                </div>
+                <ul>
+                    <li>Rehab of Scarborough cable systems.</li>
+                    <li>Quality control on MDU projects.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <div class="education-item">
+                <h3>Network Engineering Certificate (AEC / DEP)</h3>
+                <p>Xintra Computer College, Toronto, ON | 2001 – 2002</p>
+            </div>
+            <div class="education-item">
+                <h3>Certificate in Information Systems</h3>
+                <p>Humber College | 1997</p>
+            </div>
+            <div class="education-item">
+                <h3>Diploma</h3>
+                <p>George Brown College, Toronto, ON | 1980 – 1983</p>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <span class="skill-tag">Spatial Net</span>
+                <span class="skill-tag">AutoCAD</span>
+                <span class="skill-tag">FTTH / FTTX</span>
+                <span class="skill-tag">HFC Networks</span>
+                <span class="skill-tag">GPON</span>
+                <span class="skill-tag">Telecom</span>
+                <span class="skill-tag">Telecom Tower</span>
+                <span class="skill-tag">Highway Design</span>
+                <span class="skill-tag">Mechanical Drafting</span>
+                <span class="skill-tag">OSP Design</span>
+                <span class="skill-tag">RF System Design</span>
+                <span class="skill-tag">MapInfo</span>
+                <span class="skill-tag">MicroStation</span>
+            </div>
+        </section>
+
+        <section id="additional">
+            <h2>Additional Information</h2>
+            <ul style="list-style-type: disc; margin-left: 1.5rem; font-size: 0.95rem;">
+                <li>Experience with AutoCAD Drafting (Highway design, Telecom tower design, C.S.A and various service utilities).</li>
+                <li>Expertise in cut and die industry, electrical & mechanical drafting, geographic information systems.</li>
+                <li>Proficient in Microsoft Office Suite & Windows OS (2003–2010).</li>
+                <li>Resourceful, self-starter, ability to work in a fast-paced environment with an upbeat attitude.</li>
+                <li>Dynamic, reliable, team-player, and able to maintain excellent client relations.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Charisios Karathanasis. All rights reserved.</p>
+    </footer>
+</div>
+
+</body>
+</html>
